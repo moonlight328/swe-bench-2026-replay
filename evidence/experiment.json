@@ -1,0 +1,307 @@
+{
+  "dataset": "SWE-bench/SWE-bench_Verified",
+  "revision": "78f471bf655a3137b2e8a75af1501690ec009ec3",
+  "harness_commit": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+  "historical_source": "https://github.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high",
+  "historical_commit": "91d698864ff763cf59ec0176bf49fceb00f67940",
+  "baseline_date": "2026-02-17",
+  "requested_model": "gpt-6.3-astra",
+  "effort": "high",
+  "timeout_seconds": 1800,
+  "cases": [
+    {
+      "id": "django__django-14011",
+      "run": "astra-2026-formal",
+      "issue": "https://code.djangoproject.com/ticket/32416",
+      "base_commit": "e4430f22c8e3d29ce5d9d0263fba57121938d06d",
+      "image": "swebench/sweb.eval.x86_64.django_1776_django-14011:latest",
+      "image_digest": "sha256:6b66e8db005518fa6c41fb44132ee515f32fe4e24dd7bc3b340eb9bfaea88e38",
+      "cli": "codex-cli 0.180.0",
+      "snapshot_tree": "0880e74cbb0ab42b84c6f76618648a992d64f876",
+      "row_sha256": "22f17b14bc073257cc92f9d019aacf2ea0749dec9e2c5dc9ea1705146518a51b",
+      "patch_sha256": "2a0bea7dd43f8857cffdb8c1494f37288d2f86ca500db3fe8644473496172da5",
+      "gold": {
+        "score": [
+          true,
+          "17/17",
+          "2/2"
+        ]
+      },
+      "opus": {
+        "model": "anthropic/claude-opus-4-5-20251101",
+        "input_tokens": 386566,
+        "cached_input_tokens": 354583,
+        "output_tokens": 6096,
+        "observed_span_seconds": 104.992,
+        "shell_calls": 28,
+        "score": [
+          false,
+          "0/17",
+          "2/2"
+        ]
+      },
+      "astra": {
+        "requested_model": "gpt-6.3-astra",
+        "input_tokens": 651726,
+        "cached_input_tokens": 621854,
+        "output_tokens": 5139,
+        "elapsed_seconds": 204.497,
+        "shell_calls": 21,
+        "score": [
+          false,
+          "0/17",
+          "2/2"
+        ]
+      },
+      "opus_patch_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/django__django-14011/patch.diff",
+      "opus_patch_sha256": "13cdbb5707fa6414b5198528bd6bdbcf00e2b4d0be1da5d9300060bec922db59",
+      "opus_trajectory_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/django__django-14011/django__django-14011.traj.json",
+      "opus_trajectory_sha256": "8f3b71f537e531400f9005ee832fc9fe8de21e9fccee3775e70e25a0d8185460"
+    },
+    {
+      "id": "sympy__sympy-17630",
+      "run": "astra-2026-formal",
+      "issue": "https://github.com/sympy/sympy/pull/17630",
+      "base_commit": "58e78209c8577b9890e957b624466e5beed7eb08",
+      "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-17630:latest",
+      "image_digest": "sha256:9b839af473048e347a0f435e920bfa5206e588b59a5187bef826352ac05ae73a",
+      "cli": "codex-cli 0.180.0",
+      "snapshot_tree": "6511a0ce9f26ede7f4abc7d4c06ceded39d28ba0",
+      "row_sha256": "785fa5527c0c9bc9f994fc10dedfa54a5f0eccf7c09f500a29126ba8e37ff9e6",
+      "patch_sha256": "30bb6d04bd409e0540160ec708bab2d900ca07b402a711b02ab35a52dd1ee74d",
+      "gold": {
+        "score": [
+          true,
+          "2/2",
+          "19/19"
+        ]
+      },
+      "opus": {
+        "model": "anthropic/claude-opus-4-5-20251101",
+        "input_tokens": 641283,
+        "cached_input_tokens": 608359,
+        "output_tokens": 10643,
+        "observed_span_seconds": 217.826,
+        "shell_calls": 38,
+        "score": [
+          false,
+          "1/2",
+          "19/19"
+        ]
+      },
+      "astra": {
+        "requested_model": "gpt-6.3-astra",
+        "input_tokens": 278822,
+        "cached_input_tokens": 253415,
+        "output_tokens": 2543,
+        "elapsed_seconds": 96.303,
+        "shell_calls": 8,
+        "score": [
+          true,
+          "2/2",
+          "19/19"
+        ]
+      },
+      "opus_patch_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/sympy__sympy-17630/patch.diff",
+      "opus_patch_sha256": "18b8fee9ab78a99c9f5be949a112cca792be22630811bddf21f9940bc037668c",
+      "opus_trajectory_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/sympy__sympy-17630/sympy__sympy-17630.traj.json",
+      "opus_trajectory_sha256": "31bd8d5328fd3cceb033b7e56c06e92037db1ffa30c7b1e0d60bb39351c858ed"
+    },
+    {
+      "id": "matplotlib__matplotlib-25311",
+      "run": "astra-2026-formal",
+      "issue": "https://github.com/matplotlib/matplotlib/issues/25300",
+      "base_commit": "430fb1db88843300fb4baae3edc499bbfe073b0c",
+      "image": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-25311:latest",
+      "image_digest": "sha256:3e08e93c4788b52c21ed959dc401e62e5dd6d95f52b92a389018a36b8f1e3142",
+      "cli": "codex-cli 0.180.0",
+      "snapshot_tree": "40de1c266108f5bd3ba8a086013027c2e98b0778",
+      "row_sha256": "272e16add0afa275943fcce71c956f25a7197c8c6d01110185d77575c4714efb",
+      "patch_sha256": "58b82671cf9c4dbba14d7ab958ff3a075092743b653a134ee021740d89912676",
+      "gold": {
+        "score": [
+          true,
+          "1/1",
+          "181/181"
+        ]
+      },
+      "opus": {
+        "model": "anthropic/claude-opus-4-5-20251101",
+        "input_tokens": 2520627,
+        "cached_input_tokens": 2448761,
+        "output_tokens": 35395,
+        "observed_span_seconds": 679.925,
+        "shell_calls": 87,
+        "score": [
+          false,
+          "1/1",
+          "179/181"
+        ]
+      },
+      "astra": {
+        "requested_model": "gpt-6.3-astra",
+        "input_tokens": 338082,
+        "cached_input_tokens": 319686,
+        "output_tokens": 3634,
+        "elapsed_seconds": 147.15,
+        "shell_calls": 13,
+        "score": [
+          true,
+          "1/1",
+          "181/181"
+        ]
+      },
+      "opus_patch_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/matplotlib__matplotlib-25311/patch.diff",
+      "opus_patch_sha256": "3103031308e8a04564b4a93c98253b6c7b81d7e333654da1c1673e5f162612d0",
+      "opus_trajectory_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/matplotlib__matplotlib-25311/matplotlib__matplotlib-25311.traj.json",
+      "opus_trajectory_sha256": "0574cda5ed7bc281f6a1d5baaab1f2373da149aab19ff9ec54e0ffd34f812083"
+    },
+    {
+      "id": "scikit-learn__scikit-learn-10297",
+      "run": "astra-2026-formal",
+      "issue": "https://github.com/scikit-learn/scikit-learn/issues/10284",
+      "base_commit": "b90661d6a46aa3619d3eec94d5281f5888add501",
+      "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-10297:latest",
+      "image_digest": "sha256:58b80e9100f9d107291b5ea37c76583ed4851d8e18ec07aef197f1803a290986",
+      "cli": "codex-cli 0.180.0",
+      "snapshot_tree": "d803dea57902be508ca6c5131007d452d593e8aa",
+      "row_sha256": "d0ce60732c612c5f812d487fe6b2c5fd37448d688c5201b76e7cfd94d5fcdc75",
+      "patch_sha256": "6038477a9e82dbb37a026460bd42088fdbc8d43059833b61c9a851a8b56c549a",
+      "gold": {
+        "score": [
+          true,
+          "1/1",
+          "28/28"
+        ]
+      },
+      "opus": {
+        "model": "anthropic/claude-opus-4-5-20251101",
+        "input_tokens": 386778,
+        "cached_input_tokens": 358358,
+        "output_tokens": 6062,
+        "observed_span_seconds": 138.736,
+        "shell_calls": 34,
+        "score": [
+          true,
+          "1/1",
+          "28/28"
+        ]
+      },
+      "astra": {
+        "requested_model": "gpt-6.3-astra",
+        "input_tokens": 157539,
+        "cached_input_tokens": 144789,
+        "output_tokens": 1971,
+        "elapsed_seconds": 112.407,
+        "shell_calls": 8,
+        "score": [
+          true,
+          "1/1",
+          "28/28"
+        ]
+      },
+      "opus_patch_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/scikit-learn__scikit-learn-10297/patch.diff",
+      "opus_patch_sha256": "fa60018bdcd4f158d842fa48d8f0c27e90dac304dd57aaeb6cd1c7f6f189071a",
+      "opus_trajectory_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/scikit-learn__scikit-learn-10297/scikit-learn__scikit-learn-10297.traj.json",
+      "opus_trajectory_sha256": "54970cc9c1bf70d1296e79c18a783c36210f157c69c1f240d6d8a921481d33de"
+    },
+    {
+      "id": "sympy__sympy-20590",
+      "run": "astra-2026-formal",
+      "issue": "https://github.com/sympy/sympy/issues/20567",
+      "base_commit": "cffd4e0f86fefd4802349a9f9b19ed70934ea354",
+      "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-20590:latest",
+      "image_digest": "sha256:3a282752833ce34730ee0621e22033501c993f45742775ca57f04c9ff27178a0",
+      "cli": "codex-cli 0.180.0",
+      "snapshot_tree": "7d23c0279ecd62722b2c0d71d6596bbd9eabdd32",
+      "row_sha256": "a6ad3abd730514da0f2e8283df4afdd55e1e0b223e2ffba0e50c507183a49879",
+      "patch_sha256": "5c3804098d234f41f8e6fce99f03fc0a8b14010870d36f34af486dae23bfb904",
+      "gold": {
+        "score": [
+          true,
+          "1/1",
+          "21/21"
+        ]
+      },
+      "opus": {
+        "model": "anthropic/claude-opus-4-5-20251101",
+        "input_tokens": 189385,
+        "cached_input_tokens": 166519,
+        "output_tokens": 4924,
+        "observed_span_seconds": 103.106,
+        "shell_calls": 26,
+        "score": [
+          true,
+          "1/1",
+          "21/21"
+        ]
+      },
+      "astra": {
+        "requested_model": "gpt-6.3-astra",
+        "input_tokens": 125590,
+        "cached_input_tokens": 115886,
+        "output_tokens": 1109,
+        "elapsed_seconds": 78.414,
+        "shell_calls": 5,
+        "score": [
+          true,
+          "1/1",
+          "21/21"
+        ]
+      },
+      "opus_patch_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/sympy__sympy-20590/patch.diff",
+      "opus_patch_sha256": "9581a6a5474aa324fc05e9e2f065c399c1f6ac2cd0ae7fb7b7554e50b0c1ecb6",
+      "opus_trajectory_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/sympy__sympy-20590/sympy__sympy-20590.traj.json",
+      "opus_trajectory_sha256": "fcc967537d69991eb90e76639c5a100435836cf8cf8c0f713c739804f5c53861"
+    },
+    {
+      "id": "django__django-11099",
+      "run": "astra-2026-formal",
+      "issue": "https://code.djangoproject.com/ticket/30257",
+      "base_commit": "d26b2424437dabeeca94d7900b37d2df4410da0c",
+      "image": "swebench/sweb.eval.x86_64.django_1776_django-11099:latest",
+      "image_digest": "sha256:cca302934edd881cc4f1e4647a389a25cdaa3c02bfa33667a4204934a09c4fb1",
+      "cli": "codex-cli 0.180.0",
+      "snapshot_tree": "cb08383bf787f14b91e82664ebedf84c92748e51",
+      "row_sha256": "d9805fcfec0623902a8304d43da640084913c3519ef7447304d3cde5e91c534f",
+      "patch_sha256": "ee6b8d370d129027786aeeaee1cc9f17834d1783378b2c4a483b03f47433ea29",
+      "gold": {
+        "score": [
+          true,
+          "3/3",
+          "19/19"
+        ]
+      },
+      "opus": {
+        "model": "anthropic/claude-opus-4-5-20251101",
+        "input_tokens": 47685,
+        "cached_input_tokens": 33067,
+        "output_tokens": 2812,
+        "observed_span_seconds": 44.847,
+        "shell_calls": 11,
+        "score": [
+          true,
+          "3/3",
+          "19/19"
+        ]
+      },
+      "astra": {
+        "requested_model": "gpt-6.3-astra",
+        "input_tokens": 76480,
+        "cached_input_tokens": 71542,
+        "output_tokens": 816,
+        "elapsed_seconds": 61.345,
+        "shell_calls": 4,
+        "score": [
+          true,
+          "3/3",
+          "19/19"
+        ]
+      },
+      "opus_patch_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/django__django-11099/patch.diff",
+      "opus_patch_sha256": "dcd7202d62b786de764d90d5793d4d1d2f531486e1bd4f2c0b7bf5507a82163d",
+      "opus_trajectory_url": "https://raw.githubusercontent.com/SWE-bench-submissions/verified_20260217_mini-v2.0.0_claude-4-5-opus-high/91d698864ff763cf59ec0176bf49fceb00f67940/django__django-11099/django__django-11099.traj.json",
+      "opus_trajectory_sha256": "b2b3242633785ed80561017737e7586f924ddd420b2f63cbb8e61d3ad5b4d79c"
+    }
+  ]
+}
