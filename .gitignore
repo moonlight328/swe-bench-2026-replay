@@ -1,0 +1,33 @@
+# Local Python and grading output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+replay-output/
+logs/
+private/
+baseline/
+results/
+*.log
+*.jsonl
+*.zip
+.env
+.env.*
+.codex*/
+auth.json
+*.pem
+*.key
+# Keep local production assets out of this text-only repository
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.mp4
+*.mov
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve archived bytes, including the original UTF-8 BOM and CRLF in CSV.
+evidence/** -text
+licenses/** -text
